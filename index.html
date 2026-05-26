@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SNRI Lecture Notes for Physicians (2025–2026) | Dr. Hamid Fazal</title>
+    <!-- Tailwind CSS for Modern, Clean Design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .sidebar-link:hover { background-color: #f3f4f6; color: #1e3a8a; }
+        .medical-callout { border-left-width: 4px; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <!-- Header Section -->
+    <header class="bg-blue-900 text-white shadow-md border-b-4 border-blue-700 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div>
+                <span class="text-xs uppercase tracking-widest text-blue-200 font-semibold block">Clinical Education Resources</span>
+                <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Advanced Psychopharmacology Notes</h1>
+            </div>
+            <a href="#author-profile" class="flex items-center gap-3 bg-blue-800 hover:bg-blue-700 transition px-3 py-2 rounded-lg border border-blue-600">
+                <img src="https://i.ibb.co/My3dwRwv/IMG-20260331-WA0003.jpg" alt="Dr. Hamid Fazal" class="w-9 h-9 rounded-full object-cover border-2 border-blue-300">
+                <div class="text-left">
+                    <p class="text-sm font-semibold leading-tight">Dr. Hamid Fazal</p>
+                    <p class="text-xs text-blue-200">MBBS, MD (USA)</p>
+                </div>
+            </a>
+        </div>
+    </header>
+
+    <div class="max-w-7xl mx-auto px-4 py-8 grid grid-cols-1 lg:grid-cols-4 gap-8">
+        
+        <!-- Left Sidebar Navigation (Sticky) -->
+        <aside class="lg:col-span-1 block">
+            <div class="sticky top-24 bg-white rounded-xl p-4 shadow-sm border border-gray-200 max-h-[80vh] overflow-y-auto">
+                <h3 class="text-xs font-bold uppercase text-gray-400 tracking-wider mb-3 px-2">Table of Contents</h3>
+                <nav class="space-y-1 text-sm font-medium text-gray-600">
+                    <a href="#introduction" class="block p-2 rounded sidebar-link transition"><i class="fa-solid fa-book-open mr-2 text-blue-600"></i>Introduction</a>
+                    <a href="#mechanism" class="block p-2 rounded sidebar-link transition"><i class="fa-solid fa-circle-nodes mr-2 text-blue-600"></i>Mechanism of Action</a>
+                    <a href="#major-agents" class="block p-2 rounded sidebar-link transition"><i class="fa-solid fa-capsules mr-2 text-blue-600"></i>Major SNRIs & Pharmacology</a>
+                    <a href="#ssri-vs-snri" class="block p-2 rounded sidebar-link transition"><i class="fa-solid fa-scale-balanced mr-2 text-blue-600"></i>SNRIs vs SSRIs</a>
+                    <a href="#clinical-guidelines" class="block p-2 rounded sidebar-link transition"><i class="fa-solid fa-clipboard-list mr-2 text-blue-600"></i>Guideline Position (2025)</a>
+                    <a href="#special-populations" class="block p-2 rounded sidebar-link transition"><i class="fa-solid fa-users-medical mr-2 text-blue-600"></i>Special Populations</a>
+                    <a href="#dosing-timeline" class="block p-2 rounded sidebar-link transition"><i class="fa-solid fa-stopwatch mr-2 text-blue-600"></i>Dosing & Response Timeline</a>
+                    <a href="#adverse-effects" class="block p-2 rounded sidebar-link transition"><i class="fa-solid fa-triangle-exclamation mr-2 text-blue-600"></i>Adverse Effects & Warnings</a>
+                    <a href="#indications" class="block p-2 rounded sidebar-link transition"><i class="fa-solid fa-notes-medical mr-2 text-blue-600"></i>Specific Indications</a>
+                    <a href="#research-trends" class="block p-2 rounded sidebar-link transition"><i class="fa-solid fa-microscope mr-2 text-blue-600"></i>Modern Research Trends</a>
+                    <a href="#clinical-pearls" class="block p-2 rounded sidebar-link transition"><i class="fa-solid fa-lightbulb mr-2 text-blue-600"></i>Clinical Pearls & Mistakes</a>
+                </nav>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="lg:col-span-3 space-y-12">
+            
+            <!-- Main Title Banner -->
+            <section class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-200">
+                <div class="border-b pb-4 mb-4">
+                    <span class="bg-blue-100 text-blue-800 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded">Lecture Notes Series</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-gray-900 mt-2">Serotonin–Norepinephrine Reuptake Inhibitors (SNRIs)</h2>
+                    <p class="text-gray-500 font-medium mt-1">Advanced Lecture Notes for Physicians (2025–2026 Update)</p>
+                </div>
+                <p class="text-gray-600 leading-relaxed">
+                    This comprehensive document outlines the core psychopharmacology, clinical application thresholds, safety parameters, and emerging research paradigms surrounding SNRI classification. Prepared for clinicians, residents, and advanced healthcare education.
+                </p>
+            </section>
+
+            <!-- 1. Introduction -->
+            <section id="introduction" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-200 scroll-mt-24">
+                <h3 class="text-xl sm:text-2xl font-bold text-gray-900 border-b pb-3 mb-4 flex items-center gap-2">
+                    <span class="w-2 h-6 bg-blue-700 rounded"></span> Introduction
+                </h3>
+                <p class="text-gray-700 mb-4 leading-relaxed">
+                    Serotonin–Norepinephrine Reuptake Inhibitors (SNRIs) are a major class of modern antidepressants that enhance both serotonergic and noradrenergic neurotransmission. They act as critical "bridging agents" between classic selective serotonergic options and multi-modal modern neuro-therapies.
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-4">
+                    <div class="bg-blue-50/50 rounded-xl p-4 border border-blue-100">
+                        <h4 class="font-bold text-blue-900 mb-2"><i class="fa-solid fa-star mr-2 text-blue-700"></i>Clinical Advantages Over SSRIs</h4>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-600 mt-1 text-xs"></i> Greater efficacy in severe major depressive episodes</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-600 mt-1 text-xs"></i> Superior modulation of fatigue, low baseline drive, and energy deficit</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-600 mt-1 text-xs"></i> Pronounced benefits for comorbid neuropathic and chronic musculoskeletal pain</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-600 mt-1 text-xs"></i> Broader coverage of debilitating somatic symptoms</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 rounded-xl p-4 border border-gray-200">
+                        <h4 class="font-bold text-gray-900 mb-2"><i class="fa-solid fa-hospital-user mr-2 text-gray-700"></i>Primary Clinical Utility</h4>
+                        <ul class="space-y-1.5 text-sm text-gray-700 grid grid-cols-1 sm:grid-cols-2 gap-x-2">
+                            <li>• Major Depressive Disorder</li>
+                            <li>• Generalized Anxiety (GAD)</li>
+                            <li>• Panic Disorder</li>
+                            <li>• Social Anxiety Disorder</li>
+                            <li>• Fibromyalgia Syndromes</li>
+                            <li>• Diabetic Neuropathy</li>
+                            <li>• Vasomotor Symptoms</li>
+                            <li>• Selected PTSD cases</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Mechanism of Action -->
+            <section id="mechanism" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-200 scroll-mt-24">
+                <h3 class="text-xl sm:text-2xl font-bold text-gray-900 border-b pb-3 mb-4 flex items-center gap-2">
+                    <span class="w-2 h-6 bg-blue-700 rounded"></span> Mechanism of Action
+                </h3>
+                <p class="text-gray-700 mb-4">
+                    SNRIs competitively inhibit both the <strong>Serotonin Transporter (SERT)</strong> and the <strong>Norepinephrine Transporter (NET)</strong>. This dual-channel mechanism significantly increases synaptic availability of both monoamines within the central nervous system.
+                </p>
+                <div class="bg-gradient-to-r from-blue-900 to-indigo-950 text-white rounded-xl p-5 shadow-inner">
+                    <h4 class="font-bold text-blue-200 mb-3"><i class="fa-solid fa-brain mr-2"></i>Why Norepinephrine (NE) Enhancement Matters</h4>
+                    <p class="text-sm text-slate-200 mb-3">
+                        Pure serotonergic manipulation often leaves residual somatic and cognitive dysfunction untouched. Dual-targeting optimizes clinical pathways governing:
+                    </p>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-sm font-medium">
+                        <div class="bg-white/10 px-3 py-1.5 rounded text-center">Energy & Drive</div>
+                        <div class="bg-white/10 px-3 py-1.5 rounded text-center">Intrinsic Motivation</div>
+                        <div class="bg-white/10 px-3 py-1.5 rounded text-center">Concentration Span</div>
+                        <div class="bg-white/10 px-3 py-1.5 rounded text-center">Psychomotor Retardation</div>
+                        <div class="bg-white/10 px-3 py-1.5 rounded text-center">Descending Pain Pathways</div>
+                        <div class="bg-white/10 px-3 py-1.5 rounded text-center">Executive Function</div>
+                    </div>
+                    <p class="text-xs text-blue-300 mt-4 italic"><i class="fa-solid fa-circle-info mr-1"></i> Neurobiologic basis for treatment efficacy in patients who demonstrate past failure on standard SSRI trials.</p>
+                </div>
+            </section>
+
+            <!-- 3. Major SNRIs & Pharmacology -->
+            <section id="major-agents" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-200 scroll-mt-24">
+                <h3 class="text-xl sm:text-2xl font-bold text-gray-900 border-b pb-3 mb-4 flex items-center gap-2">
+                    <span class="w-2 h-6 bg-blue-700 rounded"></span> Major SNRIs & Pharmacology
+                </h3>
+                
+                <!-- SNRI Comparison Table -->
+                <div class="overflow-x-auto rounded-xl border border-gray-200 shadow-sm mb-6">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-gray-100 text-xs font-bold text-gray-700 uppercase tracking-wider border-b border-gray-200">
+                                <th class="p-4">Drug</th>
+                                <th class="p-4">Relative NE Activity</th>
+                                <th class="p-4">Primary Class Features</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-sm divide-y divide-gray-200 text-gray-700">
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4 font-bold text-blue-900">Venlafaxine</td>
+                                <td class="p-4 text-amber-700 font-semibold">Dose-dependent</td>
+                                <td class="p-4">Behaves like an SSRI at low doses (&lt;75mg/d); strong noradrenergic tone emerges at higher doses (&gt;150mg/d). Extensive clinical evidence.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4 font-bold text-blue-900">Desvenlafaxine</td>
+                                <td class="p-4 text-orange-700 font-semibold">Moderate</td>
+                                <td class="p-4">Active metabolite of venlafaxine. Features cleaner hepatic phase II metabolism, reducing CYP2D6 drug-drug interaction profile.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4 font-bold text-blue-900">Duloxetine</td>
+                                <td class="p-4 text-green-700 font-semibold">Balanced</td>
+                                <td class="p-4">Demonstrates highly balanced SERT/NET affinity across standard therapeutic ranges. Primary choice for chronic neuropathic pain profiles.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4 font-bold text-blue-900">Levomilnacipran</td>
+                                <td class="p-4 text-red-700 font-semibold">Strong NE Effect</td>
+                                <td class="p-4">Highest relative norepinephrine-to-serotonin activity ratio among approved agents. Indicated for severe fatigue and executive slowing.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4 font-bold text-blue-900">Milnacipran</td>
+                                <td class="p-4 text-red-700 font-semibold">Strong NE Effect</td>
+                                <td class="p-4">Principally localized utility for fibromyalgia management; highly limited implementation for purely psychiatric conditions.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Levomilnacipran Callout -->
+                <div class="medical-callout bg-red-50 border-red-500 rounded-r-xl p-4">
+                    <span class="text-xs uppercase font-bold text-red-800 tracking-wide block mb-1"><i class="fa-solid fa-circle-exclamation mr-1"></i> Pharmacological Note: Levomilnacipran</span>
+                    <p class="text-sm text-gray-700 leading-relaxed">
+                        Due to its high baseline NE potency, levomilnacipran is heavily leveraged in managing fatigue-predominant depressive phenotypes, marked low motivation states, and subjective cognitive slowing or concentration deficits.
+                    </p>
+                </div>
+            </section>
+
+            <!-- 4. SNRIs vs SSRIs -->
+            <section id="ssri-vs-snri" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-200 scroll-mt-24">
+                <h3 class="text-xl sm:text-2xl font-bold text-gray-900 border-b pb-3 mb-4 flex items-center gap-2">
+                    <span class="w-2 h-6 bg-blue-700 rounded"></span> SNRIs vs SSRIs Differential Profile
+                </h3>
+                
+                <div class="overflow-x-auto rounded-xl border border-gray-200 shadow-sm">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-gray-100 text-xs font-bold text-gray-700 uppercase tracking-wider border-b border-gray-200">
+                                <th class="p-4">Clinical Feature</th>
+                                <th class="p-4">SSRIs</th>
+                                <th class="p-4">SNRIs</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-sm divide-y divide-gray-200 text-gray-700">
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4 font-medium">Anxiety Efficacy</td>
+                                <td class="p-4 text-emerald-700 font-medium">Excellent</td>
+                                <td class="p-4 text-emerald-700 font-medium">Excellent</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4 font-medium">Severe Depressive States</td>
+                                <td class="p-4 text-amber-700">Moderate Response</td>
+                                <td class="p-4 text-emerald-700 font-semibold">Often Superior</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4 font-medium">Fatigue Symptoms</td>
+                                <td class="p-4 text-red-700">Less Robust Response</td>
+                                <td class="p-4 text-emerald-700 font-semibold">Significantly Better</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4 font-medium">Chronic Pain Comorbidity</td>
+                                <td class="p-4 text-red-700">Highly Limited</td>
+                                <td class="p-4 text-emerald-700 font-semibold">Strong Remediation</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4 font-medium">Blood Pressure Effects</td>
+                                <td class="p-4 text-gray-600">Minimal to None</td>
+                                <td class="p-4 text-amber-700 font-semibold">Possible Dose-Dependent Increase</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4 font-medium">Discontinuation Severity</td>
+                                <td class="p-4 text-amber-700">Moderate</td>
+                                <td class="p-4 text-red-700 font-bold">Significantly Higher (e.g., Venlafaxine)</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-4 font-medium">Secondary Emotional Blunting</td>
+                                <td class="p-4 text-red-700">Commonly Reported</td>
+                                <td class="p-4 text-gray-700">Can be less severe under select agents</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 5. Current Guideline Position (2025) -->
+            <section id="clinical-guidelines" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-200 scroll-mt-24">
+                <h3 class="text-xl sm:text-2xl font-bold text-gray-900 border-b pb-3 mb-4 flex items-center gap-2">
+                    <span class="w-2 h-6 bg-blue-700 rounded"></span> Guideline Prescribing Positions
+                </h3>
+                <p class="text-gray-700 mb-4">
+                    Modern algorithmic psychiatric consensus increasingly places SNRIs forward as primary intervention options in specific clinical contexts:
+                </p>
+                <div class="space-y-3">
+                    <div class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg border">
+                        <i class="fa-solid fa-user-doctor text-blue-700 mt-1"></i>
+                        <div>
+                            <strong class="text-gray-950 block">When to Prioritize over Monotherapy SSRIs:</strong>
+                            <p class="text-sm text-gray-600 mt-0.5">Presentation includes marked psychomotor apathy, primary SSRI treatment trial failures, chronic pain phenotypes, or functional/executive cognitive impairment.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 p-3 bg-gray-50 rounded-lg border">
+                        <i class="fa-solid fa-kit-medical text-green-700 mt-1"></i>
+                        <div>
+                            <strong class="text-gray-950 block">Targeted Selection Preferences:</strong>
+                            <p class="text-sm text-gray-600 mt-0.5"><strong>Duloxetine</strong> for complex pain + mood disorders; <strong>Venlafaxine</strong> for severe treatment-resistant melancholic depression; <strong>Desvenlafaxine</strong> for straightforward metabolic needs in multi-drug medical regimens.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 6. Special Populations & Clinical Safety -->
+            <section id="special-populations" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-200 scroll-mt-24">
+                <h3 class="text-xl sm:text-2xl font-bold text-gray-900 border-b pb-3 mb-4 flex items-center gap-2">
+                    <span class="w-2 h-6 bg-blue-700 rounded"></span> Prescribed Risk and Special Populations
+                </h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="border rounded-xl p-4 bg-gray-50">
+                        <h4 class="font-bold text-gray-900 border-b pb-2 mb-3 flex items-center gap-2"><i class="fa-solid fa-kidneys text-blue-700"></i> Chronic Kidney Disease & Dialysis</h4>
+                        <ul class="text-sm text-gray-700 space-y-2">
+                            <li><strong>Duloxetine:</strong> Avoid completely or utilize extreme caution within severe renal impairment ranges ($eGFR < 30$ mL/min).</li>
+                            <li><strong>Venlafaxine / Desvenlafaxine:</strong> Excretion patterns demand standardized dose titration and downward adjustments.</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="border rounded-xl p-4 bg-gray-50">
+                        <h4 class="font-bold text-gray-900 border-b pb-2 mb-3 flex items-center gap-2"><i class="fa-solid fa-person-cane text-amber-700"></i> Geriatric Considerations</h4>
+                        <ul class="text-sm text-gray-700 space-y-2">
+                            <li><strong>Hyponatremia Risk:</strong> Substantially elevated in elderly cohorts, underlying CKD, or concurrent loop/thiazide diuretic regimens.</li>
+                            <li><strong>Vitals/Safety:</strong> Requires active surveillance for drug-induced orthostasis, paradoxical appetite loss, and subsequent falls.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7. Dosing & Response Timeline -->
+            <section id="dosing-timeline" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-200 scroll-mt-24">
+                <h3 class="text-xl sm:text-2xl font-bold text-gray-900 border-b pb-3 mb-4 flex items-center gap-2">
+                    <span class="w-2 h-6 bg-blue-700 rounded"></span> Clinical Dosing Matrix & Treatment Timeline
+                </h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+                    <!-- Dosing Table Container -->
+                    <div class="md:col-span-3 overflow-x-auto rounded-xl border border-gray-200 shadow-sm">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-gray-100 text-xs font-bold text-gray-700 uppercase tracking-wider border-b border-gray-200">
+                                    <th class="p-3">Drug</th>
+                                    <th class="p-3">Starting Dose</th>
+                                    <th class="p-3">Target Range</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-sm divide-y divide-gray-200 text-gray-700">
+                                <tr>
+                                    <td class="p-3 font-semibold">Venlafaxine XR</td>
+                                    <td class="p-3">37.5–75 mg</td>
+                                    <td class="p-3">75–225 mg</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-semibold">Desvenlafaxine</td>
+                                    <td class="p-3">25–50 mg</td>
+                                    <td class="p-3">50–100 mg</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-semibold">Duloxetine</td>
+                                    <td class="p-3">30 mg</td>
+                                    <td class="p-3">60–120 mg</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-semibold">Levomilnacipran</td>
+                                    <td class="p-3">20 mg</td>
+                                    <td class="p-3">40–120 mg</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-semibold">Milnacipran</td>
+                                    <td class="p-3">12.5 mg BID</td>
+                                    <td class="p-3">50 mg BID</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Timeline Card -->
+                    <div class="md:col-span-2 bg-slate-50 border rounded-xl p-4">
+                        <h4 class="font-bold text-sm text-slate-900 uppercase tracking-wide mb-3"><i class="fa-solid fa-clock-rotate-left mr-1"></i> Expected Response Horizon</h4>
+                        <div class="space-y-3 text-xs">
+                            <div class="flex gap-2"><span class="font-bold text-blue-800 shrink-0 w-14">Week 1:</span> <span class="text-gray-600">Transient GI effects, somatic activation phase.</span></div>
+                            <div class="flex gap-2"><span class="font-bold text-blue-800 shrink-0 w-14">Weeks 2-4:</span> <span class="text-gray-600">Early micro-improvements in affect and daily volition.</span></div>
+                            <div class="flex gap-2"><span class="font-bold text-blue-800 shrink-0 w-14">Weeks 4-8:</span> <span class="text-gray-600">Primary core therapeutic consolidation.</span></div>
+                            <div class="flex gap-2"><span class="font-bold text-blue-800 shrink-0 w-14">Weeks 8-12:</span> <span class="text-gray-600">Full clinical evaluation for true non-response switches.</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 8. Adverse Effects & Warnings -->
+            <section id="adverse-effects" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-200 scroll-mt-24">
+                <h3 class="text-xl sm:text-2xl font-bold text-gray-900 border-b pb-3 mb-4 flex items-center gap-2">
+                    <span class="w-2 h-6 bg-blue-700 rounded"></span> Adverse Effect Management & Critical Black-Boxes
+                </h3>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm mb-6">
+                    <div class="p-4 bg-indigo-50/50 rounded-xl border border-indigo-100">
+                        <h4 class="font-bold text-indigo-950 mb-2"><i class="fa-solid fa-droplet text-indigo-700 mr-2"></i>Serotonergic Profiles</h4>
+                        <p class="text-gray-700">Nausea, diaphoresis (excessive sweating), sleep cycle disruption (insomnia), and variable features of long-term sexual dysfunction.</p>
+                    </div>
+                    <div class="p-4 bg-amber-50/50 rounded-xl border border-amber-100">
+                        <h4 class="font-bold text-amber-950 mb-2"><i class="fa-solid fa-heart-pulse text-amber-700 mr-2"></i>Noradrenergic Profiles</h4>
+                        <p class="text-gray-700">Elevations in resting heart rate, dose-dependent arterial hypertension, mild terminal tremors, and acute psychomotor jitteriness.</p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="medical-callout bg-red-50 border-red-600 rounded-r-xl p-4">
+                        <h4 class="font-bold text-red-950 text-sm flex items-center gap-2 mb-1"><i class="fa-solid fa-triangle-exclamation"></i> CRITICAL WARNING: SNRI Discontinuation Syndrome</h4>
+                        <p class="text-sm text-gray-700 leading-relaxed">
+                            SNRIs display some of the most aggressive discontinuation syndromes in neuro-psychopharmacology—with <strong>Venlafaxine</strong> and <strong>Desvenlafaxine</strong> presenting the highest clinical risks. Abrupt cessation induces debilitating "brain zaps," severe orthostatic vertigo, intense nausea, extreme irritability, and paresthesia. Abrupt discontinuation must be absolutely avoided; transition strategies call for extended step-down or brief fluoxetine cross-tapers.
+                        </p>
+                    </div>
+
+                    <div class="medical-callout bg-amber-50 border-amber-600 rounded-r-xl p-4">
+                        <h4 class="font-bold text-amber-950 text-sm flex items-center gap-2 mb-1"><i class="fa-solid fa-shield-halved"></i> Autonomic Toxicity: Serotonin Syndrome</h4>
+                        <p class="text-sm text-gray-700 leading-relaxed">
+                            Risk compounding scales rapidly when SNRIs are cross-prescribed or combined with high-risk agents such as MAOIs, Tramadol, Linezolid, or high-dose Dextromethorphan. Closely monitor for hyperreflexia, spontaneous or inducible clonus, hyperthermia, and acute delirium.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 9. Specific Indications -->
+            <section id="indications" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-200 scroll-mt-24">
+                <h3 class="text-xl sm:text-2xl font-bold text-gray-900 border-b pb-3 mb-4 flex items-center gap-2">
+                    <span class="w-2 h-6 bg-blue-700 rounded"></span> Indications in Pain & Precision Medicine
+                </h3>
+                
+                <div class="space-y-4 text-sm text-gray-700">
+                    <p class="leading-relaxed">
+                        The utility of SNRIs in modern pain medicine stems from their ability to reinforce descending pain inhibitory pathways in the spinal cord, a feature distinct from standard SSRIs.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+                        <div class="p-4 border rounded-xl bg-gray-50"><strong class="text-blue-900 block mb-1">Pain Syndromes</strong> Duloxetine has strong evidence in diabetic neuropathy, fibromyalgia, and chronic low back pain.</div>
+                        <div class="p-4 border rounded-xl bg-gray-50"><strong class="text-blue-900 block mb-1">Fibromyalgia</strong> Duloxetine and Milnacipran carry regulatory approval to target overlapping pain and fatigue.</div>
+                        <div class="p-4 border rounded-xl bg-gray-50"><strong class="text-blue-900 block mb-1">Pharmacogenomics</strong> CYP2D6 metabolizer status significantly affects plasma levels of Venlafaxine and Duloxetine.</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 10. Modern Research Trends -->
+            <section id="research-trends" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-200 scroll-mt-24">
+                <h3 class="text-xl sm:text-2xl font-bold text-gray-900 border-b pb-3 mb-4 flex items-center gap-2">
+                    <span class="w-2 h-6 bg-blue-700 rounded"></span> Modern Research Trends (2025–2026)
+                </h3>
+                <div class="space-y-4 text-sm text-gray-700">
+                    <p>
+                        Current directions in clinical psychopharmacology highlight several key shifts:
+                    </p>
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li><strong>Functional Recovery Focus:</strong> Moving beyond simple symptom reduction toward restoring executive function, occupational performance, and processing speed.</li>
+                        <li><strong>Beyond Pure Serotonin:</strong> Exploring multi-modal agents, including neurosteroids, glutamatergic modulating systems, and Triple Reuptake Inhibitors (SNDRIs).</li>
+                        <li><strong>Precision Psychiatry:</strong> Developing biomarker-guided prescribing and symptom-cluster targeting to improve first-line treatment matching.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 11. Clinical Pearls & Mistakes -->
+            <section id="clinical-pearls" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-200 scroll-mt-24">
+                <h3 class="text-xl sm:text-2xl font-bold text-gray-900 border-b pb-3 mb-4 flex items-center gap-2">
+                    <span class="w-2 h-6 bg-blue-700 rounded"></span> Clinical Pearls & Practical Guardrails
+                </h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
+                    <div class="bg-emerald-50 rounded-xl p-5 border border-emerald-200">
+                        <h4 class="font-bold text-emerald-950 mb-3 flex items-center gap-2"><i class="fa-solid fa-square-check text-emerald-700 text-base"></i> Prescribing Pearls</h4>
+                        <ul class="space-y-2 text-emerald-900">
+                            <li>• If severe fatigue dominates, favor Levomilnacipran or high-dose Venlafaxine.</li>
+                            <li>• If chronic somatic pain is a major feature, select Duloxetine.</li>
+                            <li>• In highly anxious patients, start at the lowest possible dose to minimize initial activation jitteriness.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-red-50 rounded-xl p-5 border border-red-200">
+                        <h4 class="font-bold text-red-950 mb-3 flex items-center gap-2"><i class="fa-solid fa-circle-xmark text-red-700 text-base"></i> Common Mistakes to Avoid</h4>
+                        <ul class="space-y-2 text-red-900">
+                            <li>• Escalating venlafaxine doses too rapidly without baseline vitals.</li>
+                            <li>• Neglecting regular blood pressure monitoring at high doses.</li>
+                            <li>• Initiating duloxetine in patients with significant chronic liver disease.</li>
+                            <li>• Missing underlying bipolar disorder prior to initiating potent noradrenergic agents.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Comprehensive Comparison Matrix -->
+                <div class="mt-8">
+                    <h4 class="text-base font-bold text-gray-900 mb-3">Cross-Class Property Matrix</h4>
+                    <div class="overflow-x-auto rounded-xl border border-gray-200 shadow-sm text-xs sm:text-sm">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-gray-100 font-bold text-gray-700 border-b">
+                                    <th class="p-3">Feature</th>
+                                    <th class="p-3">Venlafaxine</th>
+                                    <th class="p-3">Duloxetine</th>
+                                    <th class="p-3">Desvenlafaxine</th>
+                                    <th class="p-3">Levomilnacipran</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y text-gray-700">
+                                <tr class="hover:bg-gray-50">
+                                    <td class="p-3 font-semibold">Anxiety Evidence</td>
+                                    <td class="p-3 text-emerald-700 font-medium">Excellent</td>
+                                    <td class="p-3 text-emerald-700 font-medium">Excellent</td>
+                                    <td class="p-3 text-amber-700">Moderate</td>
+                                    <td class="p-3 text-amber-700">Moderate</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50">
+                                    <td class="p-3 font-semibold">Pain Benefit</td>
+                                    <td class="p-3 text-amber-700">Moderate</td>
+                                    <td class="p-3 text-emerald-700 font-medium">Excellent</td>
+                                    <td class="p-3 text-gray-400">Limited</td>
+                                    <td class="p-3 text-gray-400">Limited</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50">
+                                    <td class="p-3 font-semibold">Withdrawal Severity</td>
+                                    <td class="p-3 text-red-700 font-bold">Highest</td>
+                                    <td class="p-3 text-amber-700 font-medium">Mod-High</td>
+                                    <td class="p-3 text-red-600 font-semibold">High</td>
+                                    <td class="p-3 text-amber-700">Moderate</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50">
+                                    <td class="p-3 font-semibold">BP Elevation</td>
+                                    <td class="p-3 text-red-600 font-medium">Common</td>
+                                    <td class="p-3 text-amber-700">Moderate</td>
+                                    <td class="p-3 text-amber-600">Mild-Mod</td>
+                                    <td class="p-3 text-red-600">Moderate</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50">
+                                    <td class="p-3 font-semibold">Fatigue Benefit</td>
+                                    <td class="p-3 text-emerald-600 font-medium">Good</td>
+                                    <td class="p-3 text-amber-700">Moderate</td>
+                                    <td class="p-3 text-amber-700">Moderate</td>
+                                    <td class="p-3 text-emerald-700 font-bold">Excellent</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50">
+                                    <td class="p-3 font-semibold">CYP Interactions</td>
+                                    <td class="p-3 text-amber-700">Moderate</td>
+                                    <td class="p-3 text-red-600 font-bold">Significant</td>
+                                    <td class="p-3 text-emerald-700">Minimal</td>
+                                    <td class="p-3 text-emerald-700">Minimal</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Conclusion -->
+            <section class="bg-gray-900 text-white rounded-2xl p-6 sm:p-8 shadow-md">
+                <h3 class="text-xl font-bold text-blue-400 mb-3">Conclusion</h3>
+                <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                    SNRIs represent highly versatile tools in clinical psychopharmacology. Rather than viewing them simply as "stronger SSRIs," the modern physician should approach them as distinct neurobiologic tools to be matched carefully to specific clinical and somatic presentations.
+                </p>
+                <div class="border-t border-slate-700 pt-4">
+                    <h5 class="text-xs uppercase font-bold tracking-wider text-slate-400 mb-2">Suggested Further Reading</h5>
+                    <div class="flex flex-wrap gap-x-4 gap-y-2 text-xs text-blue-300 font-medium">
+                        <a href="https://www.mayoclinic.org" target="_blank" class="hover:underline hover:text-white transition"><i class="fa-solid fa-arrow-up-right-from-square mr-1"></i> Mayo Clinic</a>
+                        <a href="https://my.clevelandclinic.org" target="_blank" class="hover:underline hover:text-white transition"><i class="fa-solid fa-arrow-up-right-from-square mr-1"></i> Cleveland Clinic</a>
+                        <a href="https://cpicpgx.org" target="_blank" class="hover:underline hover:text-white transition"><i class="fa-solid fa-arrow-up-right-from-square mr-1"></i> CPIC Guideline Portal</a>
+                        <a href="https://psychopharmacologyinstitute.com" target="_blank" class="hover:underline hover:text-white transition"><i class="fa-solid fa-arrow-up-right-from-square mr-1"></i> Psychopharmacology Institute</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Profile / Introduction Section -->
+            <hr class="border-gray-200">
+            
+            <section id="author-profile" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-200 scroll-mt-24">
+                <div class="flex flex-col md:flex-row items-center md:items-start gap-6">
+                    <img src="https://i.ibb.co/My3dwRwv/IMG-20260331-WA0003.jpg" alt="Dr. Hamid Fazal" class="w-32 h-32 rounded-2xl object-cover shadow-md border-4 border-gray-100 shrink-0">
+                    <div class="space-y-3 text-center md:text-left">
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">Dr. Hamid Fazal, MBBS, MD (USA)</h3>
+                            <p class="text-sm font-semibold text-blue-800">Physician | Chronic Disease & Mental Health | PGD (Nutrition)</p>
+                        </div>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Dr. Hamid Fazal operates at the critical interface of chronic medical illness and psychiatric care. Bringing comprehensive background experience from ICU environments, continuous ambulatory peritoneal dialysis/CKD care, and a four-year tenure as an outpatient OPD In-charge managing complex diabetes, hypertension, and multi-system chronic disease states. 
+                        </p>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            He balances clinical workload with active psychiatry community outreach, providing ongoing care frameworks for pediatric and adult neurodevelopmental/cognitive conditions including epilepsy, cerebral palsy, and specialized behavioral management. His overarching academic fields span cognitive aging dynamics, precision clinical nutrition, and AI-assisted healthcare tool integration to deliver scalable, evidence-based medical education resources globally.
+                        </p>
+                        <div class="pt-2 flex flex-wrap justify-center md:justify-start gap-2">
+                            <span class="bg-gray-100 text-gray-700 text-xs px-2.5 py-1 rounded-md font-medium">Neuropsychiatry</span>
+                            <span class="bg-gray-100 text-gray-700 text-xs px-2.5 py-1 rounded-md font-medium">Cognitive Aging</span>
+                            <span class="bg-gray-100 text-gray-700 text-xs px-2.5 py-1 rounded-md font-medium">Chronic Disease Nutrition</span>
+                            <span class="bg-gray-100 text-gray-700 text-xs px-2.5 py-1 rounded-md font-medium">Medical AI Tools</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 border-t border-gray-200 mt-20 py-6">
+        <div class="max-w-7xl mx-auto px-4 text-center text-xs text-gray-500 space-y-1">
+            <p>&copy; 2026 Dr. Hamid Fazal. Open source medical education resource resource under MIT License.</p>
+            <p>Clinical Disclaimer: Provided for educational purposes only. Direct patient care modifications must align with full clinical diagnostic workups.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
